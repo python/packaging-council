@@ -9,8 +9,8 @@
 
 ## Discussion Notes
 
+- We had skipped last week's meeting, due to lack of availability.
 - We have completed an initial review of outstanding packaging PEPs.
-- We marked doing an initial review of outstanding packaging PEPs as completed.
 - We briefly talked about the [Friction in packaging PEPs](https://blog.schuetze.link/friction-in-packaging-peps/) blog post.
   - We've started addressing how to make small changes to standards.
   - We also liked trying an informal "final comment period" (FCP) so people know when to raise anything that's still outstanding.
